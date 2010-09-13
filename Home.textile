@@ -13,4 +13,3 @@ Oddities when using the back button
 
 Download:
 "http://matburt.net/files/mobileorg-0.1alpha.apk":http://matburt.net/files/mobileorg-0.1alpha.apk
-or on the [[Downloads]] page.
