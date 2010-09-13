@@ -19,4 +19,4 @@ When you first start the application up you'll need to click "Menu" and then "Se
 
 You can long click on any listview item and select to view it's immediate hierarchy in a document view
 
-[[SetupNotes][Some notes on getting this to work]]
+[[SetupNotes]]
