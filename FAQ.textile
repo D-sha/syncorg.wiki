@@ -1,3 +1,5 @@
 (No answers yet, just questions.. :))
 
 # Where are files located on the phone in case I want to resync and start over?
+
+A: The files are located under: /data/data/com.matburt.mobileorg/files    Soon I would like to allow them to be stored on the sdcard
