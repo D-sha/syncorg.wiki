@@ -14,6 +14,7 @@ features:
 
 known issues:
 * If you are upgrading from 0.3 to 0.4 you will need to re-enter your settings.  If you get Force Close on startup then you will need to uninstall and reinstall.
+* It appears that in some cases using https instead of http... this appears to be an issue with Android
 * Oddities synchronizing files, removed files don’t go away
 
 Download:
