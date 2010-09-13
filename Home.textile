@@ -26,7 +26,7 @@ Download:
 The most recent release: "http://matburt.net/files/mobileorg-0.4alpha.apk":http://matburt.net/files/mobileorg-0.4alpha.apk
 The latest development snapshot: "http://matburt.net/files/mobileorg-debug.apk":http://matburt.net/files/mobileorg-debug.apk
 
-When you first start the application up you'll need to click "Menu" and then "Settings" and enter your webdav information (including the full path to your index.org file).  After saving you can click "Menu" again then "Sync".   Once that has finished it will populate the display and you can drill into your document structure.
+When you first start the application up the Settings menu will open.  Enter your WebDAV information (including the full path to your index.org file).  The settings are automatically saved so push your phone's 'Back' button.   Then you can click "Menu" and then "Sync".   Once that has finished it will populate the display and you can drill into your document structure.
 
 You can long click on any listview item and select to view it's immediate hierarchy in a document view
 
