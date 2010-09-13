@@ -1,0 +1,28 @@
+To get this working I just added this to my existing site configuration:
+
+<pre>
+	DAVLockDB /usr/local/apache/var/DAVLock
+	<Location /org>
+	    DAV On  
+	    AuthType Basic
+	    AuthName "My Org Files"
+	    AuthUserFile /where/your/htpasswd/is
+	    <Limit GET PUT POST DELETE PROPFIND PROPPATCH MKCOL COPY MOVE LOCK UNLOCK>
+		Require valid-user
+	    </Limit>
+	</Location>
+</pre>
+
+You may have to:
+
+<pre>
+a2enmod dav
+</pre>
+
+After syncing, nothing was showing up in the client.  This is because your initial file can only be a link to other files:
+
+index.org
+<pre>
+* [[first.org][FIRST]]
+* [[second.org][SECOND]]
+</pre>
