@@ -5,3 +5,7 @@
 # MobileOrg is displaying an empty list even after a sync, what happened?
 
  A: Chances are you don't have a proper checksum.dat on your webdav share.  Try doing another org-mobile-push, and make sure that file exists on the webdav share.
+
+# I want to synchronize mobileorg with files on my sdcard, how do I do this?
+
+A:  You should download a file manager and locate the full path, on most android phones the sdcard is at /sdcard.  If you use Dropbox it will download to /sdcard/dropbox/... by default.
