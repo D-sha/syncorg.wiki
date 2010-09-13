@@ -28,7 +28,8 @@ roadmap for 0.5-beta
 * Implement Dropbox and a generalized synchronization API to make it easy to develop modules that will recognize other storage mechanisms
 * Implement Widget preferences and extend the Widget functionality
 
-Future ideas
+Future ideas (Want to contribute?  Pick one of these)
+* Revamp User Interface
 * Integrate with ASE for possible Org Babel Support: "android-scripting":http://code.google.com/p/android-scripting/
 * Location awareness possibly with the new google-maps: "google-maps emacs":http://julien.danjou.info/blog/2010.html#M%2Dx%20google%2Dmaps
 
