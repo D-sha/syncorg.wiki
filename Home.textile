@@ -13,7 +13,8 @@ features:
 * Support for capturing notes
 
 known issues:
-Oddities synchronizing files, removed files don’t go away
+* If you are upgrading from 0.3 to 0.4 you will need to re-enter your settings.  If you get Force Close on startup then you will need to uninstall and reinstall.
+* Oddities synchronizing files, removed files don’t go away
 
 Download:
 The most recent release: "http://matburt.net/files/mobileorg-0.4alpha.apk":http://matburt.net/files/mobileorg-0.4alpha.apk
