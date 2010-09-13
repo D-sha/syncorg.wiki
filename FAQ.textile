@@ -1,3 +1,7 @@
 # Where are files located on the phone in case I want to resync and start over?
 
  A: The files are located under: /data/data/com.matburt.mobileorg/files if you choose the internal storage option, or /sdcard/mobileorg if you choose the sdcard option under settings.
+
+# MobileOrg is displaying an empty list even after a sync, what happened?
+
+ A: Chances are you don't have a proper checksum.dat on your webdav share.  Try doing another org-mobile-push, and make sure that file exists on the webdav share.
