@@ -17,6 +17,11 @@ known issues:
 * It appears that in some cases using https instead of http... this appears to be an issue with Android
 * Oddities synchronizing files, removed files don’t go away
 
+roadmap for 0.5-beta
+* Refactor file synchronization and storage to implement file modification and TODO state changing
+* Implement Dropbox and a generalized synchronization API to make it easy to develop modules that will recognize other storage mechanisms
+* Implement Widget preferences
+
 Download:
 The most recent release: "http://matburt.net/files/mobileorg-0.4alpha.apk":http://matburt.net/files/mobileorg-0.4alpha.apk
 The latest development snapshot: "http://matburt.net/files/mobileorg-debug.apk":http://matburt.net/files/mobileorg-debug.apk
