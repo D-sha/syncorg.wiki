@@ -1,4 +1,4 @@
-MobileOrg for Android is now available from the Android market, browse to the following link from your phone:
+MobileOrg for Android is now available from the Android market, browse to the following link from your phone or scan the QR Code at the bottom of the page:
 
 "MobileOrg in the Android Market":market://search?q=pname:com.matburt.mobileorg
 
@@ -42,3 +42,6 @@ You can long click on any listview item and select to view it's immediate hierar
 
 [[SetupNotes]]
 [[FAQ]]
+
+
+   !http://matburt.net/images/mobileorg-qr.png!
