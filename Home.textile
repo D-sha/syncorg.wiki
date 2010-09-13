@@ -7,9 +7,11 @@ Sync files from server
 Drill down into the document heirarchy
 Long click to view the current level in a document view
 Shows as a document when there are no more subheadings
+Show simple TODO states
+Store files on sdcard or on internal memory
+
 known issues:
 Oddities synchronizing files, removed files don’t go away
-Oddities when using the back button
 Document view isn't scrollable
 
 Download:
