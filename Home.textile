@@ -1,3 +1,7 @@
+MobileOrg for Android is now available from the Android market, browse to the following link from your phone:
+
+"MobileOrg in the Android Market":market://search?q=pname:com.matburt.mobileorg
+
 0.4 Alpha Release Notes:
 
 MobileOrg for the Android Platform
