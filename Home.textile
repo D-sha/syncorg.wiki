@@ -1,1 +1,14 @@
-Welcome to the mobileorg-android wiki!
+0.1 Alpha Release Notes:
+
+First Alpha version of MobileOrg for the Android Platform
+
+features:
+Sync files from server
+Drill down into the document heirarchy
+Long click to view the current level in a document view
+Shows as a document when there are no more subheadings
+known issues:
+Oddities synchronizing files, removed files don’t go away
+Oddities when using the back button
+Download:
+"http://matburt.net/files/mobileorg_0.1alpha.apk"http://matburt.net/files/mobileorg_0.1alpha.apk
