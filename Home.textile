@@ -18,3 +18,5 @@ Download:
 When you first start the application up you'll need to click "Menu" and then "Settings" and enter your webdav information.  After saving you can click "Menu" again then "Sync".   Once that has finished it will populate the display and you can drill into your document structure.
 
 You can long click on any listview item and select to view it's immediate hierarchy in a document view
+
+[[SetupNotes][Some notes on getting this to work]]
