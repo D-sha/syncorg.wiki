@@ -7,7 +7,7 @@ MobileOrg for Android is now available from the Android market, browse to the fo
 MobileOrg for the Android Platform
 
 features:
-* Sync files from a webdav server or your local sdcard. Syncing from your sdcard let's you download your files using Dropbox (or similar service) and picking up those changes locally.
+* Sync files from a webdav server or your local sdcard. Syncing from your sdcard let's you download your files using Dropbox (or similar service) and pick up those changes locally.
 * Drill down into the document heirarchy
 * Long click to view the current level in a document view
 * Shows as a document when there are no more subheadings
