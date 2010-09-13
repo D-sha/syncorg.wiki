@@ -1,4 +1,6 @@
-To get this working I just added this to my existing site configuration:
+*NOTE* There is a known issue within Android that causes synchronization issues from HTTPS, so please use HTTP if you can
+
+Here is an example Apache configuration:
 
 <pre>
 	DAVLockDB /usr/local/apache/var/DAVLock
