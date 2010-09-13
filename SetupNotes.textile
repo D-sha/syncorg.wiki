@@ -26,3 +26,5 @@ index.org
 * [[first.org][FIRST]]
 * [[second.org][SECOND]]
 </pre>
+
+index.org is created by org-mode when you "push" your files into the staging area.
