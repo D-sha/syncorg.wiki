@@ -23,8 +23,8 @@ After syncing, nothing was showing up in the client.  This is because your initi
 
 index.org
 <pre>
-* [[first.org][FIRST]]
-* [[second.org][SECOND]]
+  * [[first.org][FIRST]]
+  * [[second.org][SECOND]]
 </pre>
 
 index.org is created by org-mode when you "push" your files into the staging area.
