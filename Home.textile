@@ -4,7 +4,7 @@ MobileOrg for Android is now available from the Android market, browse to the fo
 
 If the market link isn't available to you, you may also download the APK directly by clicking the following link
 
-"MobileOrg Direct Download":http://matburt.net/files/mobileorg-debug.apk
+"MobileOrg Direct Download":http://matburt.net/files/mobileorg-release.apk
 
 0.4.5 Release Notes:
 
