@@ -28,6 +28,11 @@ known issues:
 * It appears that in some cases using https instead of http causes synchronization to fail... this appears to be an issue with Android
 * Oddities synchronizing files, removed files don’t go away
 
+features for 0.4.8
+* Status bar notifications for due/scheduled items
+* Accurately colored TODO items
+* Set better spacing for list items
+
 roadmap for 0.5+
 * Implement Dropbox and a generalized synchronization API to make it easy to develop modules that will recognize other storage mechanisms
 * Supporte editing Body
