@@ -29,7 +29,7 @@ known issues:
 * Oddities synchronizing files, removed files don’t go away
 
 features for 0.4.8
-* Status bar notifications for due/scheduled items
+* Call the Capture interface using the Intent "com.matburt.mobileorg.CAPTURE" from outside of the application
 * Accurately colored TODO items
 * Set better spacing for list items
 
