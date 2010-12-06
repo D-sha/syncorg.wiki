@@ -49,6 +49,7 @@ When you first start the application up the Settings menu will open.  Enter your
 
 You can long click on any listview item and select to view it's immediate hierarchy in a document view
 
+[[Scripting]]
 [[Dropbox Setup]]
 [[SetupNotes]]
 [[FAQ]]
