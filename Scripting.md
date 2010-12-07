@@ -13,7 +13,7 @@ Here's an example of a Python [[ASE/SL4A|http://code.google.com/p/android-script
   a = droid.startActivity("com.matburt.mobileorg.CAPTURE", None, None, {'txtValue':message}, False)
 ```
 
-How to remind yourself that you have captured new items en route?
+How to remind yourself that you have captured some new items en route?
 
 * When back on your Computer at home you might already have forgotten about your newly captured items. If you have already synced, these show up in the file from-mobile.org, but contain no TAGs or TODO keywords. Therefore they probably won't show up in your Agenda View in Emacs. What I do to remind myself about the new entries that need to be refiled etc., is letting a Cronjob probe if there are some new items in the file and print its content directly to the desktop with Conky.
 
@@ -54,7 +54,7 @@ Save this one under ~/bin/org-mobile-sync/conky-mobile.sh (or whatever). Note th
 
 * Third, you need a special config-file for Conky with the name given in the above script (~/.conkyrc-mobile):
 
-```
+```bash
 own_window yes
 own_window_type override
 own_window_transparent yes
@@ -84,8 +84,8 @@ ${Color green}NEW TASKS
 ${execi 10 cat /home/sven/Dropbox/myconf/from-mobile.org | grep -v auto-revert \
 | grep -v ^$ | grep -v 20[0-9][0-9]}$color
 ```
-Fourth, set up the cronjobs, here is how mine look like:
-```
+* Fourth, set up the cronjobs, here is how mine look like:
+```bash
   */30 * *  *	*    sh /home/sven/bin/org-mobile-sync/org-mobile-pullpush.sh >/dev/null 2>&1
   */35 * * * *     DISPLAY=:0.0 /home/sven/bin/org-mobile-sync/conky-mobile.sh >/dev/null 2>&1
 ```
