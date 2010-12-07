@@ -84,10 +84,10 @@ ${Color green}NEW TASKS
 ${execi 10 cat /home/sven/Dropbox/myconf/from-mobile.org | grep -v auto-revert \
 | grep -v ^$ | grep -v 20[0-9][0-9]}$color
 ```
-* Fourth, set up the cronjobs, here is how mine look like:
+* Fourth, set up the cronjobs, here is how my crontab looks like:
 ```bash
-  */30 * *  *	*    sh /home/sven/bin/org-mobile-sync/org-mobile-pullpush.sh >/dev/null 2>&1
-  */35 * * * *     DISPLAY=:0.0 /home/sven/bin/org-mobile-sync/conky-mobile.sh >/dev/null 2>&1
+  */30 * * *	* sh /home/sven/bin/org-mobile-sync/org-mobile-pullpush.sh >/dev/null 2>&1
+  */35 * * * * DISPLAY=:0.0 /home/sven/bin/org-mobile-sync/conky-mobile.sh >/dev/null 2>&1
 ```
 
  
