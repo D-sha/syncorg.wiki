@@ -23,7 +23,7 @@ Here's an example of a Python [[ASE/SL4A|http://code.google.com/p/android-script
    #!/bin/bash
    emacs --batch --load ~/.emacs --eval "(org-mobile-pull)" --eval "(org-mobile-push)"
 ```
-Save the script under ~/bin/org-mobile-sync/org-mobile-pullpush (or whatever).
+Save the script under ~/bin/org-mobile-sync/org-mobile-pullpush.sh (or whatever).
 
 * Second, create a script that checks if from-mobile.org has some content and starts Conky to display it:
 
