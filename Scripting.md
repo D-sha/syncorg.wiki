@@ -29,7 +29,7 @@ Save the script under ~/bin/org-mobile-sync/org-mobile-pullpush (or whatever).
 
 ```bash
    #!/bin/bash                                                                     
-   ORGFILE="/home/sven/Dropbox/myconf/from-mobile.org"
+   ORGFILE="/home/sven/Dropbox/myconf/from-mobile.org" # replace that path according to your needs.
    KILLNR="$(ps ax | grep "conky -c .*conkyrc-mobile" | grep -v grep | sed 's/ pts.*//g')"
    NEWTASK="$(cat $ORGFILE | grep -v auto-revert | grep -v ^$ | grep -v 20[0-9][0-9])"
 
