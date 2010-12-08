@@ -1,11 +1,7 @@
 # Where are files located on the phone in case I want to resync and start over?
 
- A: The files are located under: /data/data/com.matburt.mobileorg/files if you choose the internal storage option, or /sdcard/mobileorg if you choose the sdcard option under settings.
+ A: The files are located under: /data/data/com.matburt.mobileorg/files if you choose the internal storage option, or /sdcard/mobileorg if you choose the sdcard option under settings.  You can also clear the application's data from Settings -> Applications
 
-# MobileOrg is displaying an empty list even after a sync, what happened?
+# I want to synchronize mobileorg with files on my sdcard or using Dropbox, how do I do this?
 
- A: Chances are you don't have a proper checksum.dat on your webdav share.  Try doing another org-mobile-push, and make sure that file exists on the webdav share.
-
-# I want to synchronize mobileorg with files on my sdcard, how do I do this?
-
-A:  You should download a file manager and locate the full path, on most android phones the sdcard is at /sdcard.  If you use Dropbox it will download to /sdcard/dropbox/... by default.
+A:  You should download a file manager and locate the full path, on most android phones the sdcard is at /sdcard.  If you use Dropbox it will download to /sdcard/dropbox/... by default.  Then select the SD Card Synchronizer and configure it with this path.
