@@ -6,6 +6,8 @@ If the market link isn't available to you, you may also download the APK directl
 
 "MobileOrg Direct Download":http://matburt.net/files/mobileorg-release.apk
 
+[[[[http://www.pledgie.com/campaigns/10553.png?skin_name=chrome]]|http://www.pledgie.com/campaigns]]
+
 0.4.8 Release Notes:
 
 MobileOrg for the Android Platform
