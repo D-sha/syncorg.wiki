@@ -27,18 +27,19 @@ features:
   Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - 2.2.  Supports installation to sdcard on Froyo (2.2)
 
-known issues:
-* If you are upgrading from 0.3 to 0.4 you will need to re-enter your settings.  If you get Force Close on startup then you will need to uninstall and reinstall.
-* It appears that in some cases using https instead of http causes synchronization to fail... this appears to be an issue with Android
-* Oddities synchronizing files, removed files don’t go away
+For 0.5:
+* Implement Dropbox support and generalize the synchronization api *This is already done, waiting on Dropbox to approve it for release*
 
-roadmap for 0.5+
-* Implement Dropbox and a generalized synchronization API to make it easy to develop modules that will recognize other storage mechanisms
-* Supporte editing Body
+roadmap for 0.5.1+
+* Support editing Body
 * Completely Revamp UI
 * Better document Display
 * Search support
 * Implement Widget preferences and extend the Widget functionality
+
+known issues:
+* It appears that in some cases using https instead of http causes synchronization to fail... there is a bug filed and I am working to find a solution
+* Oddities synchronizing files, removed files don’t go away
 
 Future ideas (Want to contribute?  Pick one of these)
 * Integrate with ASE for possible Org Babel Support: "android-scripting":http://code.google.com/p/android-scripting/
