@@ -34,6 +34,7 @@ roadmap for 0.5.1+
 * Better document Display
 * Search support
 * Implement Widget preferences and extend the Widget functionality
+* Notification service
 
 known issues:
 * It appears that in some cases using https instead of http causes synchronization to fail... there is a bug filed and I am working to find a solution
