@@ -39,12 +39,12 @@ roadmap for 0.5.1+
 * Notification service
 
 known issues:
-* It appears that in some cases using https instead of http causes synchronization to fail... there is a bug filed and I am working to find a solution
 * Oddities synchronizing files, removed files don’t go away
 
 Future ideas (Want to contribute?  Pick one of these)
 * Integrate with ASE for possible Org Babel Support: "android-scripting":http://code.google.com/p/android-scripting/
 * Location awareness possibly with the new google-maps: "google-maps emacs":http://julien.danjou.info/blog/2010.html#M%2Dx%20google%2Dmaps
+* Implement a much more powerful/prettier widget that supports capturing notes and triggering synchronization
 
 When you first start the application up the Settings menu will open.  Enter your WebDAV information (including the full path to your index.org file) or a path on your local system (I.e.: /sdcard/dropbox/org/index.org).  The settings are automatically saved so push your phone's 'Back' button.   Then you can click "Menu" and then "Sync".   Once that has finished it will populate the display and you can drill into your document structure.
 
