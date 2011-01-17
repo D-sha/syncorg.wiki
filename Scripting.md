@@ -126,6 +126,6 @@ import android
 droid = android.Android()
 droid.setClipboard(droid.recognizeSpeech()[1])
 ```
-
+To make this really _completely_ hands-free, we would need an action intent to automatically save the capture screen, which is not implemented to MobileOrg yet.
 
  
