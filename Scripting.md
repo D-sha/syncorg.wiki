@@ -121,9 +121,8 @@ Create a shortcut on your homescreen.
 
 The SL4A script SpeechToClip.py which is called in step d) looks like this:
 
-```bash
+```python
 import android
 droid = android.Android()
 droid.setClipboard(droid.recognizeSpeech()[1])
 ```
-To make this really completely hands-free, we would need an action intent to automatically save the capture screen, which is not implemented to MobileOrg yet.
