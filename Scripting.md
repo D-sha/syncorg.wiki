@@ -100,6 +100,9 @@ Instead of SL4A you can also use Tasker. The following recipe it designed to cap
 This Tasker task will first speak a welcome message, showing the readiness of the phone to listen to you. It will then repeat what Android recognized as your input. You can then decide if the input was understood correctly and proceed or, if the recognition failed (what happens quite often), you can cancel and start once again.
 
 1. Create a new task with Tasker, name it OrgCapture (or whatever)
+1. 
+1. Numbered list item
+
 2. Assign a series of actions to it:
     a) Variable Set, Name: %SAVECLIP To: %CLIP, If %CLIP is set
     b) Set Clipboard, Text: ?, Add: not checked
