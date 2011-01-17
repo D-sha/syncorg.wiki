@@ -93,4 +93,35 @@ ${execi 10 cat /home/sven/Dropbox/myconf/from-mobile.org | grep -v auto-revert \
   */35 * * * * DISPLAY=:0.0 /home/sven/bin/org-mobile-sync/conky-mobile.sh >/dev/null 2>&1
 ```
 
+**Voice Capturing with Tasker**
+
+Instead of SL4A you can also use Tasker. The following recipe it designed to capture new items completely hands-free. I use with when driving my car. I wish this task could also be started by a voice command with vlingo, but I haven't found a way yet.
+
+This Tasker task will first speak a welcome message, showing the readiness of the phone to listen to you. It will then repeat what Android recognized as your input. You can then decide if the input was understood correctly and proceed or, if the recognition failed (what happens quite often), you can cancel and start once again.
+
+1. Create a new task with Tasker, name it OrgCapture (or whatever)
+2. Assign a series of actions to it:
+    a) Variable Set, Name: %SAVECLIP To: %CLIP, If %CLIP is set
+    b) Set Clipboard, Text: ?, Add: not checked
+    c) Say, Text: Hey Sven. I'm your trusted system. Please feed me with some stuff, Engine:Voice: com.svox.pico.eng-USA, Stream: Media
+    d) Run Script, SpeechToClip.py (this is a SL4A script, see below), Terminal: unchecked
+    e) Wait, 110 ms, Until: %CLIP !~ ?
+    f) Say, Text: You said: %CLIP, engine and stream like above. This repeats what you have said in step d)
+    g) Set Clipboard, Text: %SAVECLIP, If: %SAVECLIP is set
+    h) Variable Query, Name: %HIT, Input Type: Numeric/Integer
+    i) If, %HIT Is set
+    j) Action Intent, Action: com.matburt.mobileorg.CAPTURE, Cat: None, Extra: txtValue:%CLIP, Target: Activity
+    k) Variable Clear, Name:%SAVECLIP
+3. Assign an Icon to the task, I use the unicorn of MobileOrg
+4. Create a shortcut on your homescreen.
+
+The SL4A script SpeechToClip.py which is called in step d) looks like this:
+
+```bash
+import android
+droid = android.Android()
+droid.setClipboard(droid.recognizeSpeech()[1])
+```
+
+
  
