@@ -99,8 +99,8 @@ Instead of SL4A you can also use Tasker. The following recipe it designed to cap
 
 This Tasker task will first speak a welcome message, showing the readiness of the phone to listen to you. It will then repeat what Android recognized as your input. You can then decide if the input was understood correctly and proceed or, if the recognition failed (what happens quite often), you can cancel and start once again.
 
-1. Create a new task with Tasker, name it OrgCapture (or whatever)
-1. Assign a series of actions to it:
+Create a new task with Tasker, name it OrgCapture (or whatever).
+Assign a series of actions to it:
 * Variable Set, Name: %SAVECLIP To: %CLIP, If %CLIP is set
 * Set Clipboard, Text: ?, Add: not checked
 * Say, Text: Hey Sven. I'm your trusted system. Please feed me with some stuff, Engine:Voice: com.svox.pico.eng-USA, Stream: Media
@@ -112,8 +112,8 @@ This Tasker task will first speak a welcome message, showing the readiness of th
 * If, %HIT Is set
 * Action Intent, Action: com.matburt.mobileorg.CAPTURE, Cat: None, Extra: txtValue:%CLIP, Target: Activity
 * Variable Clear, Name:%SAVECLIP
-1. Assign an Icon to the task, I use the unicorn of MobileOrg
-1. Create a shortcut on your homescreen.
+Assign an Icon to the task, I use the unicorn of MobileOrg.
+Create a shortcut on your homescreen.
 
 The SL4A script SpeechToClip.py which is called in step d) looks like this:
 
