@@ -95,9 +95,9 @@ ${execi 10 cat /home/sven/Dropbox/myconf/from-mobile.org | grep -v auto-revert \
 
 **Voice Capturing with Tasker**
 
-Instead of SL4A you can also use Tasker. The following recipe it designed to capture new items completely hands-free. I use with when driving my car. I wish this task could also be started by a voice command with vlingo, but I haven't found a way yet.
+Instead of SL4A you can also use Tasker. The following recipe is designed to capture new items completely hands-free. I use with when driving my car. I wish this task could also be *started* by a voice command with vlingo, but I haven't found a way yet. So you still have to press an icon on your home screen to start the task.
 
-This Tasker task will first speak a welcome message, showing the readiness of the phone to listen to you. It will then repeat what Android recognized as your input. You can then decide if the input was understood correctly and proceed or, if the recognition failed (what happens quite often), you can cancel and start once again.
+This Tasker task will first speak a welcome message, showing the readiness of the phone to listen to you. It will then repeat what Android recognized as your input. You can then decide if the input was understood correctly and proceed (press OK) or, if the recognition failed (what happens quite often), you can cancel and start once again.
 
 Create a new task with Tasker, name it OrgCapture (or whatever).
 
