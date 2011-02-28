@@ -1,6 +1,8 @@
 MobileOrg for Android is now available from the Android market, browse to the following link from your phone or scan the QR Code at the bottom of the page:
 
-"MobileOrg in the Android Market":market://search?q=pname:com.matburt.mobileorg
+"MobileOrg in the Android Market on your Phone":market://search?q=pname:com.matburt.mobileorg
+
+"MobileOrg in the Android Market on the web":https://market.android.com/details?id=com.matburt.mobileorg
 
 If the market link isn't available to you, you may also download the APK directly by clicking the following link
 
