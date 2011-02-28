@@ -30,9 +30,10 @@ features:
   Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - 2.3.
 
-roadmap for 0.5.1+
+roadmap for 0.5.3+
 * Support editing Body
-* Completely Revamp UI
+* Completely Revamp Capture UI
+* Fix file syncing and parsing speed
 * Better document Display
 * Search support
 * Implement Widget preferences and extend the Widget functionality
