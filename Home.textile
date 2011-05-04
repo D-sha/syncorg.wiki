@@ -12,7 +12,7 @@ If the market link isn't available to you, you may also download the APK directl
 
 "You can also Donate via paypal to support development":http://www.pledgie.com/campaigns/10553
 
-_*0.5.4 Release Notes:*_
+_*0.5.5 Release Notes:*_
 
 MobileOrg for the Android Platform
 
@@ -35,7 +35,7 @@ MobileOrg for the Android Platform
   Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - Honeycomb.
 
-*roadmap for 0.5.5*+
+*roadmap for 0.5.6*+
 * Rewrite UI
 * Fix parsing speed (using either on-demand parsing or reading the contents of the files into a database)
 * Better document Display
