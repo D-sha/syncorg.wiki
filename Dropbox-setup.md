@@ -1,3 +1,5 @@
+# Dropbox Setup
+
 # Logging in
 
 Before using MobileOrg with Dropbox you will need to log in to get an authentication token.   Do this by first selecting "Dropbox" in the "Synchronization Mode" settings menu, then select "Configure Synchronizer Settings" and choosing "Login".
