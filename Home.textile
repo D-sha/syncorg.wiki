@@ -25,7 +25,7 @@ MobileOrg for the Android Platform
 * Sync files from a webdav server or your local sdcard.
 * Sync files from Dropbox
 * Sync files in the background on a pre-defined schedule
-* Drill down into the document heirarchy
+* Drill down into the document hierarchy
 * Long click to view the current level in a document view or edit TODO state or Priority
 * Show and edit TODO states, Priority, and Title/Heading and Body text
 * Accurately colored TODO items
