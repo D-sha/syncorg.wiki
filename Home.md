@@ -67,6 +67,9 @@ You can long click on any listview item and select to view it's immediate hierar
 [[SetupNotes]]
 [[FAQ]]
 
+**Contributing Code**
+* Fork the repository and when you are done submit a merge request
+* Please use 4 character spaces and no hard tabs
 
 Free MobileOrg Version:
    !http://matburt.net/images/mobileorg-qr.png!
