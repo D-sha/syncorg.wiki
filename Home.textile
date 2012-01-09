@@ -12,15 +12,15 @@ MobileOrg for Android is now available from the Android market, browse to the fo
 
 If the market link isn't available to you, you may also download the APK directly by clicking the following link
 
-"MobileOrg Direct Download":http://matburt.net/files/mobileorg-release.apk
+"MobileOrg Direct Download":http://matburt.net/files/MobileOrg-release.apk
 
-"You can also Donate via paypal to support development":http://www.pledgie.com/campaigns/10553
-
-_*0.6.0 Release Notes:*_
+_*0.7.0 Release Notes:*_
 
 MobileOrg for the Android Platform
 
 *features:*
+* Setup wizard that walks you through connecting to your org files
+* install to sdcard
 * Works on all tablets
 * Sync files from a webdav server or your local sdcard.
 * Sync files from Dropbox
@@ -39,9 +39,9 @@ MobileOrg for the Android Platform
   Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - Honeycomb.
 
-*roadmap for 0.6.1*+
-* Rewrite UI
-* Fix parsing speed (using either on-demand parsing or reading the contents of the files into a database)
+*roadmap for 0.7.5*+
+* Revamp
+* Move org data to sqlite database
 * Better document Display
 * Search support
 * Implement Widget preferences and extend the Widget functionality
@@ -51,16 +51,15 @@ MobileOrg for the Android Platform
 * There is a major issue with self-signed certificates on https webdav connections, they don't work at all.
 
 *Future ideas* (Want to contribute?  Pick one of these)
-* On-demand file parsing to improve parse times and memory consumption
 * Integrate with ASE for possible Org Babel Support: "android-scripting":http://code.google.com/p/android-scripting/
 * Location awareness possibly with the new google-maps: "google-maps emacs":http://julien.danjou.info/blog/2010.html#M%2Dx%20google%2Dmaps
 * Implement a much more powerful/prettier widget that supports capturing notes and triggering synchronization
 * Help improve the UI
 
 *getting started:*
-When you first start the application up the Settings menu will open.  Enter your WebDAV information (including the full path to your index.org file) or a path on your local system (I.e.: /sdcard/dropbox/org/index.org) or the proper Dropbox path (see [[Dropbox Setup]]).  The settings are automatically saved so push your phone's 'Back' button.   Then you can click "Menu" and then "Sync".   Once that has finished it will populate the display and you can drill into your document structure.
+When you first open the program you will be presented with a setup wizard that will walk you through connecting to your org files.  For the WebDAV mode, give the full path to the index.org file.
 
-You can long click on any listview item and select to view it's immediate hierarchy in a document view
+After finishing setup hit "menu" and select "Synchronize"
 
 [[Scripting]]
 [[Dropbox Setup]]
