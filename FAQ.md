@@ -1,0 +1,38 @@
+### Where are files located on the phone in case I want to resync and start over?
+
+ A: The files are located under: /data/data/com.matburt.mobileorg/files if you choose the internal storage option, or /sdcard/mobileorg if you choose the sdcard option under settings.  You can also clear the application's data from Settings -> Applications
+
+### I want to synchronize mobileorg with files on my sdcard or using Dropbox, how do I do this?
+
+A:  You should download a file manager and locate the full path, on most android phones the sdcard is at /sdcard.  If you use Dropbox it will download to /sdcard/dropbox/... by default.  Then select the SD Card Synchronizer and configure it with this path.
+
+### How do I get org-mode to execute org-mobile-pull automatically?
+
+A: To get org-mode to pull at startup and at a regular interval add the following lines to your init.el
+<pre><code>(org-mobile-pull) ;; run org-mobile-pull at startup
+(run-with-timer 0 (* 60 5) 'org-mobile-pull) ;; run org-mobile-pull every 5 minutes
+</code></pre>
+
+### How do I get org-mode to execute org-mobile-push automatically?
+
+A: Automatic pushing is a little more tricky. The code below will check if an org file is in the mobile agenda list and set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, causing Emacs to run push once after it has been idle for the specified number of seconds. 
+
+<pre><code>(defvar org-mobile-push-timer nil
+  "Timer that `org-mobile-push-timer' used to reschedule itself, or nil.")
+          
+(defun org-mobile-push-with-delay ()
+  (when org-mobile-push-timer
+    (cancel-timer org-mobile-push-timer))
+  (setq org-mobile-push-timer
+        (run-with-idle-timer
+         (* 1 30) nil 'org-mobile-push)))
+
+(add-hook 'after-save-hook 
+ (lambda () 
+   (when (eq major-mode 'org-mode)
+     (dolist (file org-mobile-files-alist)
+       (if (string= (car file) buffer-name)
+           (org-mobile-push-with-delay))))
+   ))
+</code></pre>
+
