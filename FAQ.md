@@ -31,7 +31,7 @@ A: Automatic pushing is a little more tricky. The code below will check if an or
  (lambda () 
    (when (eq major-mode 'org-mode)
      (dolist (file (org-mobile-files-alist))
-       (if (string= (cdr file) (buffer-name))
+       (if (string= (expand-file-name (car file)) (buffer-file-name))
            (org-mobile-push-with-delay)))
    )))
 </code></pre>
