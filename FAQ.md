@@ -15,7 +15,7 @@ A: To get org-mode to pull at startup and monitor the file mobileorg writes to, 
   (run-with-timer
    0 secs
    (lambda (f p)
-     (unless (< p (second (time-since (elt (file-attributes f) 5))))
+     (unless (&lt; p (second (time-since (elt (file-attributes f) 5))))
        (org-mobile-pull)))
    file secs))
 
