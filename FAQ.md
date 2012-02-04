@@ -18,7 +18,7 @@ A: To get org-mode to pull at startup and monitor the file mobileorg writes to, 
        (org-mobile-pull))) 
     file secs))
 
-(defvar monitor-timer (install-monitor (file-truename "~/org/_mobileorg/mobileorg.org") 5))
+(install-monitor (file-truename "~/org/_mobileorg/mobileorg.org") 5)
 </code></pre>
 
 ### How do I get org-mode to execute org-mobile-push automatically?
