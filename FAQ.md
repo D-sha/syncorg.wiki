@@ -23,7 +23,7 @@ A: To get org-mode to pull at startup and monitor the file mobileorg writes to, 
 
 ### How do I get org-mode to execute org-mobile-push automatically?
 
-A: Automatic pushing is a little more tricky. The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
+A: The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
 
 <pre><code>(defvar org-mobile-push-timer nil
   "Timer that `org-mobile-push-timer' used to reschedule itself, or nil.")
