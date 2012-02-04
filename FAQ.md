@@ -23,7 +23,7 @@ A: To get org-mode to pull at startup and monitor the file mobileorg writes to, 
 
 ;; Do a pull every 5 minutes to circumvent problems with timestamping
 ;; (ie. dropbox bugs)
-(run-with-timer 0 (* 5 60) 'org-mobile-pull) ;; run org-mobile-pull every X minutes
+(run-with-timer 0 (* 5 60) 'org-mobile-pull)
 </code></pre>
 
 ### How do I get org-mode to execute org-mobile-push automatically?
@@ -48,6 +48,6 @@ A: The code below will check if an org file that was saved is in the mobile agen
            (org-mobile-push-with-delay 30)))
    )))
 
-(run-at-time "00:05" 86400 '(lambda () (org-mobile-push-with-delay 1))) ; refreshes agenda file each day
+(run-at-time "00:05" 86400 '(lambda () (org-mobile-push-with-delay 1))) ;; refreshes agenda file each day
 </code></pre>
 
