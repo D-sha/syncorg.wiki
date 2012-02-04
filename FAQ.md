@@ -20,6 +20,10 @@ A: To get org-mode to pull at startup and monitor the file mobileorg writes to, 
    file secs))
 
 (install-monitor (file-truename "~/org/_mobileorg/mobileorg.org") 5)
+
+;; Do a pull every 5 minutes to circumvent problems with timestamping
+;; (ie. dropbox bugs
+(run-with-timer 0 (* 5 60) 'org-mobile-pull) ;; run org-mobile-pull every X minutes
 </code></pre>
 
 ### How do I get org-mode to execute org-mobile-push automatically?
