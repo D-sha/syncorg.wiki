@@ -9,7 +9,7 @@ A:  You should download a file manager and locate the full path, on most android
 === How do I get org-mode to execute org-mobile-pull automatically? ===
 
 A: To get org-mode to pull at startup and monitor the file mobileorg writes to, add the following to your Emacs configuration:
-<code>(org-mobile-pull) ;; run org-mobile-pull at startup
+<pre><code>(org-mobile-pull) ;; run org-mobile-pull at startup
 
 (defun install-monitor (file secs)
   (run-with-timer 0 secs
@@ -19,13 +19,13 @@ A: To get org-mode to pull at startup and monitor the file mobileorg writes to, 
     file secs))
 
 (defvar monitor-timer (install-monitor (file-truename "~/org/_mobileorg/mobileorg.org") 5))
-</code>
+</code></pre>
 
 === How do I get org-mode to execute org-mobile-push automatically? ===
 
 A: Automatic pushing is a little more tricky. The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
 
-<code>(defvar org-mobile-push-timer nil
+<pre><code>(defvar org-mobile-push-timer nil
   "Timer that `org-mobile-push-timer' used to reschedule itself, or nil.")
           
 (defun org-mobile-push-with-delay ()
@@ -42,5 +42,5 @@ A: Automatic pushing is a little more tricky. The code below will check if an or
        (if (string= (expand-file-name (car file)) (buffer-file-name))
            (org-mobile-push-with-delay)))
    )))
-</code>
+</code></pre>
 
