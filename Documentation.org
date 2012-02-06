@@ -74,4 +74,4 @@ Pressing the Android "Search" button or the application's search button under th
 
 Results will display in a new list
 
-http://matburt.net/org-screen-captures/mobileorg-search-test-results.png
+[[http://matburt.net/org-screen-captures/mobileorg-search-test-results.png]]
