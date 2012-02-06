@@ -1,0 +1,13 @@
+Setting up Android Calendar Integration
+
+MobileOrg can synchronize your TODO items that have a DEADLINE or SCHEDULE element to your Android calendar.  This also allows you to synchronize your org tasks into your Google Calendar.
+
+* Set up
+
+First, create a calendar in Google calendar that will hold these entries.  You can do this at: [[http://calendar.google.com][Google Calendar]]
+
+* Visit the calendar settings section of the MobileOrg preferences
+
+[[http://matburt.net/org-screen-captures/mobileorg-calender-settings.png]]
+
+Choose the calendar you want to sync with.  It is recommended you clear your database after setting this to make sure all of your org files are pulled to the device.   MobileOrg will examine org files as they are synced to the device and any new or updated items will be added to the Calendar
