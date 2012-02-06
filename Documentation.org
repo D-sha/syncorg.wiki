@@ -1,0 +1,31 @@
+* Documentation
+
+* Initial Setup
+** Setting up the Synchronizers
+  When you first start MobileOrg you will be presented with a setup Wizard.  You can use this wizard to set up any of the basic Synchronizers:
+
+     * WebDAV
+
+     * Dropbox
+
+     * SSH/SCP
+
+     * SD Card
+
+     * No Synchronization (Capture Only)
+
+  To learn how to set up these Synchronizers visit the following page:
+
+  *[[https://github.com/matburt/mobileorg-android/wiki/Setting-up-the-Synchronizers][Setting up the Synchronizers]]*
+** Getting Started For The First Time
+  After setting up your synchronizer you will be presented with the main screen:
+
+[[http://matburt.net/org-screen-captures/mobileorg-firstrun.png]]
+
+From here you can choose to run the synchronizer for the first time, visit the application's preferences screen to set up any extra options (See *Application Settings*, or capture a new note.
+
+* Application Settings
+Many of MobileOrg's features can be enabled or configured from the application's preference menu. To explore the options available here visit the following page:
+
+*[[https://github.com/matburt/mobileorg-android/wiki/Configuring-Application-Preferences][Configuring Application Preferences]]*
+
