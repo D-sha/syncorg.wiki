@@ -1,6 +1,27 @@
 Before installing and using MobileOrg, please read its section in the [org-mode documentation](http://orgmode.org/manual/MobileOrg.html#MobileOrg) and the [[FAQ]].
 
-### 0.7.0 Release Notes ###
+### 0.8.0 Release Notes ###
+
+MobileOrg has gone through a lot of changes recently. Because of this you will need to re-synchronize all of your org files.
+
+Some of the new features:
+
+- New Storage System (org content is now stored in the database)
+- Search Support
+- Calendar Integration
+- Synchronize over SSH/SCP
+- Calendar Integration (with reminders)
+- Locale/Tasker Plugin
+- Self-signed ssl webdav certificates
+- Edit tags
+- Capture only mode
+- Complete UI revamp
+- Spanish translation
+- Improved synchronization system
+- Improved edit and capture modes
+- Full documentation in wiki
+
+Check out the "Settings" menu for new options.
 
 ### Features ###
 * Setup wizard that walks you through connecting to your org files
