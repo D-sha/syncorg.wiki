@@ -52,11 +52,6 @@ Check out the "Settings" menu for new options.
 * Decrypting encrypted org files via integration with APG ("Android Privacy Guard":http://www.thialfihar.org/projects/apg/)
   Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - Honeycomb.
-* Sqlite database storage
-* Document Display
-* Search support
-* Implement Widget preferences and extend the Widget functionality
-* Calendar Synchronization
 
 ### How to get it ###
 MobileOrg for Android is now available from the Android market, browse to the following link from your phone or scan the QR Code at the bottom of the page:
