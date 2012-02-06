@@ -57,6 +57,7 @@ Nodes will display tags and todo states:
 
 [[http://matburt.net/org-screen-captures/mobileorg-content-withtags.png]] [[http://matburt.net/org-screen-captures/mobileorg-content-todo-priority.png]]
 
+* Capturing and Editing a node
 Capturing a note and editing a note look alike and allow you to set tags and todo states, as well as a node title and body text:
 
 [[http://matburt.net/org-screen-captures/mobileorg-capture.png]]
@@ -64,3 +65,13 @@ Capturing a note and editing a note look alike and allow you to set tags and tod
 Clicking on the text area will let you modify or create node content in this buffer:
 
 [[http://matburt.net/org-screen-captures/mobileorg-capture-edittext.png]]
+
+* Searching
+
+Pressing the Android "Search" button or the application's search button under the "Menu".
+
+[[http://matburt.net/org-screen-captures/mobileorg-search-test.png]]
+
+Results will display in a new list
+
+http://matburt.net/org-screen-captures/mobileorg-search-test-results.png
