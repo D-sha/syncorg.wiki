@@ -59,5 +59,5 @@ After finishing setup hit "menu" and select "Synchronize"
 [[SetupNotes]]
 
 ### Contributing Guidelines ###
-* Fork the repository and when you are done submit a merge request
-* Please use 4 character spaces and no hard tabs
+- Fork the repository and when you are done submit a merge request
+- Please use 4 character spaces and no hard tabs
