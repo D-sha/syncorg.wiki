@@ -23,7 +23,7 @@ Some of the new features:
 
 Check out the "Settings" menu for new options.
 
-### Features ###
+### Features (outdated) ###
 * Setup wizard that walks you through connecting to your org files
 * install to sdcard
 * Works on all tablets
