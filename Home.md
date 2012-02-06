@@ -40,9 +40,6 @@ If the market link isn't available to you, you may also download the APK directl
 
 "MobileOrg Direct Download":http://matburt.net/files/MobileOrg-release.apk
 
-### Known Issues ###
-* There is a major issue with self-signed certificates on https webdav connections, they don't work at all.
-
 ### Future ideas (Want to contribute?  Pick one of these) ###
 * Integrate with ASE for possible Org Babel Support: "android-scripting":http://code.google.com/p/android-scripting/
 * Location awareness possibly with the new google-maps: "google-maps emacs":http://julien.danjou.info/blog/2010.html#M%2Dx%20google%2Dmaps
