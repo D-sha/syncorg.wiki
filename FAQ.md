@@ -1,3 +1,21 @@
+### Synchronization doesn't work!
+
+A: Before posting any issues, please make sure that you have set up org-mobile-push correctly (see question below).
+
+### Why do I need to use org-mobile-push before synchronizing?
+
+A: The org-mobile-push command will copy all files that are included in the variable org-mobile-files to a directory specified by org-mobile-directory. It will also create three additional files called checksum.dat, index.org and agendas.org.
+
+Agendas.org contains all the agendas specified in org-mobile-agendas. The idea is that Emacs will generate the agendas once in a while, instead of MobileOrg having to implement all of the features of org-mode.
+
+Checksums.dat are simply the checksum of all files that will be synchronized. MobileOrg will use those to determine what files where modified since the last synchronization, thereby speeding up the sync and reducing bandwidth consumption.
+
+Index.org contains information about the org files, like a list of tags, all files and their aliases, all todo keywords and whether a todo keyword is active or done.
+
+In addition, MobileOrg will generate so called "edit nodes" when editing nodes in the outline. This makes it possible to edit entries in MobileOrg and synchronize the changes to Emacs in a safe way.
+
+MobileOrg makes use of both checksums.dat and index.org. Without them synchronization will not work!
+
 ### Where are files located on the phone in case I want to resync and start over?
 
  A: The files are located under: /data/data/com.matburt.mobileorg/files if you choose the internal storage option, or /sdcard/mobileorg if you choose the sdcard option under settings.  You can also clear the application's data from Settings -> Applications
