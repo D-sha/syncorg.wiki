@@ -43,4 +43,24 @@ After synchronizing for the first time your screen should now look like this
 
 [[http://matburt.net/org-screen-captures/mobileorg-firstrun-aftersync.png]]
 
-From here you can click on nodes and drill down into the hierarchy.  Long clicking on
+From here you can click on nodes and drill down into the hierarchy.  Long clicking on a node will bring up a context menu:
+
+[[http://matburt.net/org-screen-captures/mobileorg-longclick-node.png]]
+
+You can choose to Edit the node or view it in document mode
+
+Clicking the android "Menu" button will bring up an action menu:
+
+[[http://matburt.net/org-screen-captures/mobileorg-basic-menu.png]]
+
+Nodes will display tags and todo states:
+
+[[http://matburt.net/org-screen-captures/mobileorg-content-withtags.png]] [[http://matburt.net/org-screen-captures/mobileorg-content-todo-priority.png]]
+
+Capturing a note and editing a note look alike and allow you to set tags and todo states, as well as a node title and body text:
+
+[[http://matburt.net/org-screen-captures/mobileorg-capture.png]]
+
+Clicking on the text area will let you modify or create node content in this buffer:
+
+[[http://matburt.net/org-screen-captures/mobileorg-capture-edittext.png]]
