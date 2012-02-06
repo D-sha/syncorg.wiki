@@ -7,6 +7,9 @@ If you find you are having trouble setting up MobileOrg please [[https://github.
   Set up the location of your org-files by configuring and running 'org-mobile-push' in emacs.
 
 ** Setting up the Synchronizers
+
+[[http://matburt.net/org-screen-captures/wizard-start.png]]
+
   When you first start MobileOrg you will be presented with a setup Wizard.  You can use this wizard to set up any of the basic Synchronizers:
 
      * WebDAV
