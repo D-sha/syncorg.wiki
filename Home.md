@@ -73,7 +73,7 @@ If the market link isn't available to you, you may also download the APK directl
 
 ### Know Issues ###
 
-For a list of known issues, please see the [issue tracker](https://github.com/matburt/mobileorg-android/issues). Before posting any new issues, please check the [[faq]].
+For a list of known issues, please see the [issue tracker](https://github.com/matburt/mobileorg-android/issues). Before posting any new issues, please check the [[FAQ]].
 
 ### Future ideas (Want to contribute?  Pick one of these) ###
 * Integrate with ASE for possible Org Babel Support: "android-scripting":http://code.google.com/p/android-scripting/
