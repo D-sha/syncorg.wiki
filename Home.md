@@ -1,4 +1,6 @@
 ### Getting Started ###
+Before using MobileOrg, please read its section in the [org-mode documentation](http://orgmode.org/manual/MobileOrg.html#MobileOrg) and the [[FAQ]].
+
 When you first open MobileOrg you will be presented with a setup wizard that will walk you through connecting to your org files.  For the WebDAV mode, give the full path to the index.org file.
 
 After finishing setup hit "menu" and select "Synchronize"
@@ -6,8 +8,6 @@ After finishing setup hit "menu" and select "Synchronize"
 [[Scripting]]
 [[Dropbox Setup]]
 [[WebDAV Setup]]
-
-Before using MobileOrg, please read its section in the [org-mode documentation](http://orgmode.org/manual/MobileOrg.html#MobileOrg) and the [[FAQ]].
 
 ### 0.8.0 Release Notes ###
 
