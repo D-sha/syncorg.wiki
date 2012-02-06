@@ -6,6 +6,8 @@ If you find you are having trouble setting up MobileOrg please [[https://github.
 * Initial Setup
   Set up the location of your org-files by configuring and running 'org-mobile-push' in emacs.
 
+  You can use MobileOrg from Locale or Tasker by looking under their Plugins sections.  These will be available immediately after MobileOrg is installed.
+
 ** Setting up the Synchronizers
 
 [[http://matburt.net/org-screen-captures/wizard-start.png]]
