@@ -1,12 +1,12 @@
 ### Synchronization doesn't work!
 
-A: Before posting any issues, please make sure that you have set up org-mobile-push correctly (see question below).
+A: Before posting any issues, please make sure that you have set up _org-mobile-push_ correctly (see question below).
 
 ### Why do I need to use org-mobile-push before synchronizing?
 
-A: The org-mobile-push command will copy all files that are included in the variable org-mobile-files to a directory specified by org-mobile-directory. It will also create three additional files called checksum.dat, index.org and agendas.org.
+A: The _org-mobile-push_ command will copy all files that are included in the variable _org-mobile-files_ to a directory specified by _org-mobile-directory_. It will also create three additional files called checksum.dat, index.org and agendas.org.
 
-Agendas.org contains all the agendas specified in org-mobile-agendas. The idea is that Emacs will generate the agendas once in a while, instead of MobileOrg having to implement all of the features of org-mode.
+Agendas.org contains all the agendas specified in _org-mobile-agendas_. The idea is that Emacs will generate the agendas once in a while, instead of MobileOrg having to implement all of the features of org-mode.
 
 Checksums.dat are simply the checksum of all files that will be synchronized. MobileOrg will use those to determine what files where modified since the last synchronization, thereby speeding up the sync and reducing bandwidth consumption.
 
