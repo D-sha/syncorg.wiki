@@ -75,7 +75,7 @@ For a list of known issues, please see the [issue tracker](https://github.com/ma
 * Location awareness possibly with the new google-maps: "google-maps emacs":http://julien.danjou.info/blog/2010.html#M%2Dx%20google%2Dmaps
 * Implement a much more powerful/prettier widget that supports capturing notes and triggering synchronization
 * Git synchronizer
-* Ubuntu One synchronizer
+* UbuntuOne synchronizer
 
 #### Contributing Guidelines ####
 
