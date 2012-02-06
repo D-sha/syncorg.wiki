@@ -29,3 +29,10 @@ Many of MobileOrg's features can be enabled or configured from the application's
 
 *[[https://github.com/matburt/mobileorg-android/wiki/Configuring-Application-Preferences][Configuring Application Preferences]]*
 
+* Basic Usage
+
+After synchronizing for the first time your screen should now look like this
+
+[[http://matburt.net/org-screen-captures/mobileorg-firstrun-aftersync.png]]
+
+From here you can click on nodes and drill down into the hierarchy.  Long clicking on
