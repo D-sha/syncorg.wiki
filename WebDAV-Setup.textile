@@ -44,13 +44,3 @@ You may have to:
 <pre>
 a2enmod dav
 </pre>
-
-After syncing, nothing was showing up in the client.  This is because your initial file can only be a link to other files:
-
-index.org
-  * [[file:first.org][FIRST]]
-  * [[file:second.org][SECOND]]
-
-index.org is created by org-mode when you "push" your files into the staging area using 'org-mobile-push'
-Please see: 
-http://orgmode.org/manual/MobileOrg.html#MobileOrg
