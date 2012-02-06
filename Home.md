@@ -77,7 +77,7 @@ If the market link isn't available to you, you may also download the APK directl
 * Implement a much more powerful/prettier widget that supports capturing notes and triggering synchronization
 * Git synchronizer
 
-### Contributing Guidelines ###
+#### Contributing Guidelines ####
 
 - Fork the repository and when you are done submit a merge request
 - Please use 4 character spaces and no hard tabs
