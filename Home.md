@@ -5,6 +5,19 @@ Then visit our Documentation:
 
 **[MobileOrg 0.8.0 Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
 
+### How to get it ###
+
+MobileOrg for Android is now available from the Android market, browse to the following link from your phone or scan the QR Code at the bottom of the page:
+
+[MobileOrg in the Android Market on your Phone](market://search?q=pname:com.matburt.mobileorg)
+[MobileOrg in the Android Market on the web](https://market.android.com/details?id=com.matburt.mobileorg)
+
+There's also a donate version!
+
+If the market link isn't available to you, you may also download the APK directly by clicking the following link
+
+[MobileOrg Direct Download](http://matburt.net/files/MobileOrg-release.apk)
+
 ### 0.8.0 Release Notes ###
 
 MobileOrg has gone through a lot of changes recently. Because of this you will need to re-synchronize all of your org files.
@@ -46,18 +59,6 @@ Check out the "Settings" menu for new options.
 * Decrypting encrypted org files via integration with APG ("Android Privacy Guard":http://www.thialfihar.org/projects/apg/)
   Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - Honeycomb.
-
-### How to get it ###
-MobileOrg for Android is now available from the Android market, browse to the following link from your phone or scan the QR Code at the bottom of the page:
-
-[MobileOrg in the Android Market on your Phone](market://search?q=pname:com.matburt.mobileorg)
-[MobileOrg in the Android Market on the web](https://market.android.com/details?id=com.matburt.mobileorg)
-
-There's also a donate version!
-
-If the market link isn't available to you, you may also download the APK directly by clicking the following link
-
-[MobileOrg Direct Download](http://matburt.net/files/MobileOrg-release.apk)
 
 ### Known Issues ###
 
