@@ -57,8 +57,7 @@ Check out the "Settings" menu for new options.
 * Support for capturing notes
 * Capture a web page (or any other "share" mechanism) to a note via the "Share Page" item in the Android Browser menu
 * Call the Capture interface using the Intent "com.matburt.mobileorg.CAPTURE" (or "com.matburt.mobileorg.donate.CAPTURE) from outside of the application.  See [[Scripting]]
-* Decrypting encrypted org files via integration with APG ("Android Privacy Guard":http://www.thialfihar.org/projects/apg/)
-  Encrypted files must end in one of three file extensions: gpg, enc, or pgp
+* Decrypting encrypted org files via integration with [Android Privacy Guard](http://www.thialfihar.org/projects/apg/). Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - Honeycomb.
 
 ### Known Issues ###
