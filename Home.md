@@ -10,6 +10,7 @@ Then visit our Documentation:
 MobileOrg for Android is now available from the Android market, browse to the following link from your phone or scan the QR Code at the bottom of the page:
 
 [MobileOrg in the Android Market on your Phone](market://search?q=pname:com.matburt.mobileorg)
+
 [MobileOrg in the Android Market on the web](https://market.android.com/details?id=com.matburt.mobileorg)
 
 There's also a donate version!
