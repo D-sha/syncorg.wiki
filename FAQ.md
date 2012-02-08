@@ -14,7 +14,7 @@ Index.org contains information about the org files, like a list of tags, all fil
 
 In addition, MobileOrg will generate so called "edit nodes" when editing nodes in the outline. This makes it possible to edit entries in MobileOrg and synchronize the changes to Emacs in a safe way.
 
-MobileOrg makes use of both checksums.dat and index.org. Without them synchronization will not work!
+MobileOrg makes use of both checksums.dat and index.org. Without them, synchronization will not work!
 
 ### I don't want all this syncing stuff, I just want to edit files!
 
@@ -22,7 +22,7 @@ MobileOrg makes use of both checksums.dat and index.org. Without them synchroniz
 
 ### The synchronization with the calendar doesn't work!
 
-**A:** The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in preferences.
+**A:** The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in the settings menu. When changing any of the options, such as enabling the calendar, press "Clear Database" in the settings menu and synchronize again.
 
 ### How do I get org-mode to execute _org-mobile-push_ automatically?
 
