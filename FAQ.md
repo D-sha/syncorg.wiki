@@ -16,7 +16,7 @@ In addition, MobileOrg will generate so called "edit nodes" when editing nodes i
 
 MobileOrg makes use of both checksums.dat and index.org. Without them, synchronization will not work!
 
-More details on how to set up _org-mobile-push_ can be found [here](http://orgmode.org/manual/Pushing-to-MobileOrg.html#Pushing-to-MobileOrg), or just type <code>alt-x customize-group org-mobile</code> in Emacs.
+More details on how to set up _org-mobile-push_ can be found [here](http://orgmode.org/manual/Pushing-to-MobileOrg.html#Pushing-to-MobileOrg), or just type <code>**alt-x** customize-group **Enter** org-mobile</code> in Emacs.
 
 ### I don't want all this syncing stuff, I just want to edit files!
 
