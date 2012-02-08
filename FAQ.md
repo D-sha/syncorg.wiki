@@ -16,15 +16,6 @@ In addition, MobileOrg will generate so called "edit nodes" when editing nodes i
 
 MobileOrg makes use of both checksums.dat and index.org. Without them synchronization will not work!
 
-### Where are files located on the phone in case I want to resync and start over?
-
-**A:** The files are located under: /data/data/com.matburt.mobileorg/files if you choose the internal storage option, or /sdcard/mobileorg if you choose the sdcard option under settings.  You can also clear the application's data from Settings -> Applications
-
-### I want to synchronize mobileorg with files on my sdcard or using Dropbox, how do I do this?
-
-**A:** You should download a file manager and locate the full path, on most android phones the sdcard is at /sdcard.  If you use Dropbox it will download to /sdcard/dropbox/... by default.  Then select the SD Card Synchronizer and configure it with this path.
-
-
 ### How do I get org-mode to execute _org-mobile-push_ automatically?
 
 **A:** The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
