@@ -16,6 +16,10 @@ In addition, MobileOrg will generate so called "edit nodes" when editing nodes i
 
 MobileOrg makes use of both checksums.dat and index.org. Without them synchronization will not work!
 
+### I don't want all this syncing stuff, I just want to edit files!
+
+**A:** MobileOrg stores the information contained in org files into a database. To view files, they first need to be transfered into that database. This is what the synchronizers do. It is currently not possible to edit files directly and will most likely not be in the near future.
+
 ### The synchronization with the calendar doesn't work!
 
 **A:** The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in preferences.
