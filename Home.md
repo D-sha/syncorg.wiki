@@ -3,7 +3,7 @@ Before using MobileOrg, please read its section in the [org-mode documentation](
 
 Then visit our Documentation:
 
-**[MobileOrg 0.8.0 Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
+**[MobileOrg 0.8.X Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
 
 ### How to get it ###
 
