@@ -16,6 +16,10 @@ In addition, MobileOrg will generate so called "edit nodes" when editing nodes i
 
 MobileOrg makes use of both checksums.dat and index.org. Without them synchronization will not work!
 
+### The synchronization with the calendar doesn't work!
+
+**A:** The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in preferences.
+
 ### How do I get org-mode to execute _org-mobile-push_ automatically?
 
 **A:** The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
