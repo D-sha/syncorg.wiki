@@ -8,6 +8,8 @@ If you find you are having trouble setting up MobileOrg please [[https://github.
 
   You can use MobileOrg from Locale or Tasker by looking under their Plugins sections.  These will be available immediately after MobileOrg is installed.
 
+  Once you have finished with the initial setup, consider setting up [[https://github.com/matburt/mobileorg-android/wiki/Setting-up-Calendar-Support][Android Calendar Support]]
+
 ** Setting up the Synchronizers
 
 [[http://matburt.net/org-screen-captures/wizard-start.png]]
