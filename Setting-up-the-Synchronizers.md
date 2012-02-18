@@ -8,6 +8,14 @@ When you start MobileOrg for the first time you will be presented with the new s
 
 From here you can select where you would like to synchronize your org files from.
 
+# Basic Synchronization Requirements and Behavior
+
+Assuming you use a mode other than **Capture Only** you will need to configure org-mode to push your files to the location that they will be synchronized from.  Read the following section in the org-mode manual for details:
+
+http://orgmode.org/manual/MobileOrg.html#MobileOrg
+
+When notes are captured in MobileOrg, or when edits are made they will be stored in a file called **mobileorg.org** which org-mode knows how to parse.
+
 # Synchronizing From WebDAV
 
 Select the "WebDAV" option from the main wizard screen and you will be presented with the webdav configuration screen
