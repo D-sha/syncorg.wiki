@@ -2,7 +2,7 @@
 
 Before posting any issues, please make sure that you have set up ''org-mobile-push'' correctly (see question below).
 
-== Why do I need to use org-mobile-push before synchronizing? ==
+=== Why do I need to use org-mobile-push before synchronizing? ===
 
 The ''org-mobile-push'' command will copy all files that are included in the variable ''org-mobile-files'' to a directory specified by ''org-mobile-directory''. It will also create three additional files called checksum.dat, index.org and agendas.org.
 
@@ -18,15 +18,15 @@ MobileOrg makes use of both checksums.dat and index.org. Without them, synchroni
 
 More details on how to set up ''org-mobile-push'' can be found [http://orgmode.org/manual/Pushing-to-MobileOrg.html#Pushing-to-MobileOrg here], or simply type <code>alt-x customize-group Enter org-mobile</code> in Emacs.
 
-== I don't want all this syncing stuff, I just want to edit files! ==
+=== I don't want all this syncing stuff, I just want to edit files! ===
 
 MobileOrg stores the information contained in org files into a database. To view files, they first need to be transfered into that database. This is what the synchronizers do. It is currently not possible to edit files directly and will most likely not be in the near future.
 
-== The synchronization with the calendar doesn't work! ==
+=== The synchronization with the calendar doesn't work! ===
 
 The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in the settings menu. When changing any of the options, such as enabling the calendar, press "Clear Database" in the settings menu and synchronize again.
 
-== How do I get org-mode to execute ''org-mobile-push'' automatically? ==
+=== How do I get org-mode to execute ''org-mobile-push'' automatically? ===
 
 The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
 
@@ -51,7 +51,7 @@ The code below will check if an org file that was saved is in the mobile agenda 
 (run-at-time "00:05" 86400 '(lambda () (org-mobile-push-with-delay 1))) ;; refreshes agenda file each day
 </pre>
 
-== How do I get org-mode to execute ''org-mobile-pull'' automatically? ==
+=== How do I get org-mode to execute ''org-mobile-pull'' automatically? ===
 
 To get org-mode to pull at startup and monitor the file mobileorg writes to, add the following to your Emacs configuration:
 <pre>(org-mobile-pull) ;; run org-mobile-pull at startup
@@ -75,5 +75,5 @@ To get org-mode to pull at startup and monitor the file mobileorg writes to, add
 (run-with-timer 0 (* 5 60) 'org-mobile-pull)
 </pre>
 
-== Why is the formatting of the code above wrong? ==
-See [https://github.com/github/markup/issues/78 issue 78 ]
+=== Why is the formatting of the code above wrong? ===
+See [https://github.com/github/markup/issues/78 issue 78]
