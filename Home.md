@@ -79,7 +79,7 @@ For a list of known issues, please see the [issue tracker](https://github.com/ma
 
 We would like your help!
 
-If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. Feel free to contact [Matburt](https://github.com/matburt) or [hdweiss](https://github.com/hdweiss) for additional details about how to contribute.
+If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. Feel free to contact [Matburt](https://github.com/matburt) or [hdweiss](https://github.com/hdweiss) for additional details on how to contribute.
 
 #### Future ideas (Want to contribute?  Pick one of these) ####
 * Git synchronizer
