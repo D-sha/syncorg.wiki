@@ -26,7 +26,7 @@ MobileOrg stores the information contained in org files into a database. To view
 
 The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in the settings menu. When changing any of the options, such as enabling the calendar, press "Clear Database" in the settings menu and synchronize again.
 
-== How do I get org-mode to execute _org-mobile-push_ automatically? ==
+== How do I get org-mode to execute ''org-mobile-push'' automatically? ==
 
 The code below will check if an org file that was saved is in the mobile agenda list and if it is the case it will set an idle timer to schedule a sync 30 seconds in the future. This will make it possible to do a chain of edits in several file, resulting in Emacs running push only once after it has been idle for the specified number of seconds. 
 
@@ -51,7 +51,7 @@ The code below will check if an org file that was saved is in the mobile agenda 
 (run-at-time "00:05" 86400 '(lambda () (org-mobile-push-with-delay 1))) ;; refreshes agenda file each day
 </code>
 
-== How do I get org-mode to execute _org-mobile-pull_ automatically? ==
+== How do I get org-mode to execute ''org-mobile-pull'' automatically? ==
 
 To get org-mode to pull at startup and monitor the file mobileorg writes to, add the following to your Emacs configuration:
 <pre>(org-mobile-pull) ;; run org-mobile-pull at startup
