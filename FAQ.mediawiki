@@ -16,7 +16,7 @@ In addition, MobileOrg will generate so called "edit nodes" when editing nodes i
 
 MobileOrg makes use of both checksums.dat and index.org. Without them, synchronization will not work!
 
-More details on how to set up ''org-mobile-push'' can be found [here](http://orgmode.org/manual/Pushing-to-MobileOrg.html#Pushing-to-MobileOrg), or simply type <code>alt-x customize-group Enter org-mobile</code> in Emacs.
+More details on how to set up ''org-mobile-push'' can be found [http://orgmode.org/manual/Pushing-to-MobileOrg.html#Pushing-to-MobileOrg here], or simply type <code>alt-x customize-group Enter org-mobile</code> in Emacs.
 
 == I don't want all this syncing stuff, I just want to edit files! ==
 
@@ -74,3 +74,6 @@ To get org-mode to pull at startup and monitor the file mobileorg writes to, add
 ;; (ie. dropbox bugs)
 (run-with-timer 0 (* 5 60) 'org-mobile-pull)
 </pre>
+
+== Why is the formatting of the code above wrong? ==
+See [https://github.com/github/markup/issues/78 issue 78 ]
