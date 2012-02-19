@@ -63,12 +63,19 @@ Check out the "Settings" menu for new options.
 
 For a list of known issues, please see the [issue tracker](https://github.com/matburt/mobileorg-android/issues). Before posting any new issues, please check the [[FAQ]].
 
-### Future ideas (Want to contribute?  Pick one of these) ###
-* Integrate with [ASE](http://code.google.com/p/android-scripting/) for possible Org Babel Support
-* Location awareness possibly with the new [google-maps package for Emacs](http://julien.danjou.info/software/google-maps.el)
-* Implement a much more powerful/prettier widget that supports capturing notes and triggering synchronization
+### Contributing ###
+
+We would like your help!
+
+If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. Feel free to contact [Matburt](https://github.com/matburt) or [hdweiss](https://github.com/hdweiss) for additional details about how to contribute.
+
+#### Future ideas (Want to contribute?  Pick one of these) ####
 * Git synchronizer
 * UbuntuOne synchronizer
+* Integrate with [ASE](http://code.google.com/p/android-scripting/) for possible Org Babel Support
+* Location awareness possibly with the new [google-maps package for Emacs](http://julien.danjou.info/software/google-maps.el)
+* Implement new widget that supports capturing notes and triggering synchronization
+* Translate strings to a new language or update incomplete translations
 
 #### Contributing Guidelines ####
 
