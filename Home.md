@@ -66,6 +66,10 @@ Check out the "Settings" menu for new options.
   * Capture a web page (or any other "share" mechanism) to a note via the "Share Page" item in the Android Browser menu
   * Call the Capture interface using Intents. See [[Scripting]] for details.
 * Locale/Tasker Integration
+* Languages supported
+  * English
+  * German
+  * Spanish
 
 ### Known Issues ###
 
