@@ -27,6 +27,7 @@ Some of the new features:
 
 - New Storage System (org content is now stored in the database)
 - Search Support
+- Encryption Support
 - Synchronize over SSH/SCP
 - Calendar Integration (with reminders)
 - Locale/Tasker Plugin
