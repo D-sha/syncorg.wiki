@@ -77,3 +77,6 @@ To get org-mode to pull at startup and monitor the file mobileorg writes to, add
 
 === Why is the formatting of the code above wrong? ===
 See [https://github.com/github/markup/issues/78 issue 78]
+
+=== The dropbox synchronizer doesn't work when I compile mobileorg from the source code! ===
+The file in ''res/values/dropbox.xml'' should contain a valid key for the Dropbox API. It is against the terms Dropbox provides to distribute that key that is integrated in the release version on Market. You can however create your own personal developer keys by going to [https://www.dropbox.com/developers/apps].
