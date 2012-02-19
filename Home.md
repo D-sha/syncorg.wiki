@@ -42,22 +42,26 @@ Some of the new features:
 Check out the "Settings" menu for new options.
 
 ### Features ###
-* Setup wizard that walks you through connecting to your org files
-* Works on all tablets
-* Sync files from a webdav server or your local sdcard.
-* Sync files from Dropbox
-* Sync files from an SSH server
-* Choose not to sync files.  Capture-only
-* Sync files in the background on a pre-defined schedule
-* Drill down into the document hierarchy
-* Long click to view the current level in a document view or edit TODO state or Priority
-* Show and edit TODO states, Priority, and Title/Heading and Body text
-* Show Scheduled or Due dates and add them to a calendar in Android
-* Support for capturing notes
-* Capture a web page (or any other "share" mechanism) to a note via the "Share Page" item in the Android Browser menu
-* Call the Capture interface using Intents. See [[Scripting]] for details.
-* Decrypting encrypted org files via integration with [Android Privacy Guard](http://www.thialfihar.org/projects/apg/). Encrypted files must end in one of three file extensions: gpg, enc, or pgp
 * Tested to work with Android versions 1.5 - Honeycomb.
+* Works on all tablets
+* Synchronization
+  * Setup wizard that walks you through connecting to your org files
+  * Sync files from sdcard
+  * Sync files from a WebDAV server
+  * Sync files from Dropbox
+  * Sync files from an SSH server
+  * Choose not to sync files (Capture-only)
+  * Sync files in the background on a pre-defined schedule
+  * Decrypting encrypted org files via integration with [Android Privacy Guard](http://www.thialfihar.org/projects/apg/). Encrypted files must end in one of three file extensions: gpg, enc, or pgp
+* Viewing
+  * Drill down into the document hierarchy
+  * Long click to view or edit a node
+  * Show and edit TODO states, Priority, Title/Heading, Tags and body text
+  * Show Scheduled or Due dates and add them to a calendar in Android
+* Capturing
+  * Support for capturing notes
+  * Capture a web page (or any other "share" mechanism) to a note via the "Share Page" item in the Android Browser menu
+  * Call the Capture interface using Intents. See [[Scripting]] for details.
 
 ### Known Issues ###
 
