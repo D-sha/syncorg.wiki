@@ -79,5 +79,5 @@ If you want to contribute, have a look at the issue tracker to get a general fee
 
 #### Contributing Guidelines ####
 
-- Fork the repository and when you are done submit a merge request
+- Fork this repository and submit a merge request with the completed feature
 - Please use 4 character spaces and no hard tabs
