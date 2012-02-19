@@ -1,4 +1,4 @@
-== Synchronization doesn't work! ==
+=== Synchronization doesn't work! ===
 
 Before posting any issues, please make sure that you have set up ''org-mobile-push'' correctly (see question below).
 
