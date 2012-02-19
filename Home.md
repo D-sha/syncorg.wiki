@@ -53,11 +53,13 @@ Check out the "Settings" menu for new options.
   * Choose not to sync files (Capture-only)
   * Sync files in the background on a pre-defined schedule
   * Decrypting encrypted org files via integration with [Android Privacy Guard](http://www.thialfihar.org/projects/apg/). Encrypted files must end in one of three file extensions: gpg, enc, or pgp
+  * Sync scheduled and deadline entries to Android's calendar
 * Viewing
   * Drill down into the document hierarchy
   * Long click to view or edit a node
+  * Display nodes (and sub-nodes) in zoomable "webpage"
   * Show and edit TODO states, Priority, Title/Heading, Tags and body text
-  * Show Scheduled or Due dates and add them to a calendar in Android
+  * Show Scheduled or Due dates
   * Search
 * Capturing
   * Support for capturing notes
