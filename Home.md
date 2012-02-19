@@ -58,10 +58,12 @@ Check out the "Settings" menu for new options.
   * Long click to view or edit a node
   * Show and edit TODO states, Priority, Title/Heading, Tags and body text
   * Show Scheduled or Due dates and add them to a calendar in Android
+  * Search
 * Capturing
   * Support for capturing notes
   * Capture a web page (or any other "share" mechanism) to a note via the "Share Page" item in the Android Browser menu
   * Call the Capture interface using Intents. See [[Scripting]] for details.
+* Locale/Tasker Integration
 
 ### Known Issues ###
 
