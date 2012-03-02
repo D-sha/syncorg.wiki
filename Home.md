@@ -80,9 +80,10 @@ For a list of known issues, please see the [issue tracker](https://github.com/ma
 
 We would like your help!
 
-If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. Feel free to contact [Matburt](https://github.com/matburt) or [hdweiss](https://github.com/hdweiss) for additional details on how to contribute.
+If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. Feel free to contact [Matburt](https://github.com/matburt) or [hdweiss](https://github.com/hdweiss) for additional details on how to contribute. Especially if you are skilled in elisp, please contact us!
 
 #### Future ideas (Want to contribute?  Pick one of these) ####
+* Extending org-mobile with new features
 * Git synchronizer
 * UbuntuOne synchronizer
 * Integrate with [ASE](http://code.google.com/p/android-scripting/) for possible Org Babel Support
