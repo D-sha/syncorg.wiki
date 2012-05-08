@@ -1,9 +1,11 @@
 ### Getting Started ###
-Before using MobileOrg, please read its section in the [org-mode documentation](http://orgmode.org/manual/MobileOrg.html#MobileOrg) and the [[FAQ]].
+Before using MobileOrg, please read its section in the [org-mode documentation](http://orgmode.org/manual/MobileOrg.html#MobileOrg).
 
-Then visit our Documentation:
+Then visit our Documentation and FAQ:
 
 **[MobileOrg 0.8.X Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
+
+**MobileOrg [[FAQ]]**
 
 ### How to get it ###
 
