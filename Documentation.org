@@ -6,6 +6,8 @@ If you find you are having trouble setting up MobileOrg please [[https://github.
 * Initial Setup
   Set up the location of your org-files by configuring and running 'org-mobile-push' in emacs.
 
+*Important NOTE*  If you are a Windows user, you will need to have md5sum.exe or sha1sum.exe in your system path before org-mobile-push will succeed.
+
   You can use MobileOrg from Locale or Tasker by looking under their Plugins sections.  These will be available immediately after MobileOrg is installed.
 
   Once you have finished with the initial setup, consider setting up [[https://github.com/matburt/mobileorg-android/wiki/Setting-up-Calendar-Support][Android Calendar Support]]
