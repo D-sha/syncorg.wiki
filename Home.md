@@ -52,6 +52,7 @@ Check out the "Settings" menu for new options.
   * Sync files from sdcard
   * Sync files from a WebDAV server
   * Sync files from Dropbox
+  * Sync files from Ubuntu One
   * Sync files from an SSH server
   * Choose not to sync files (Capture-only)
   * Sync files in the background on a pre-defined schedule
