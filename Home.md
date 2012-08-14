@@ -3,7 +3,7 @@ Before using MobileOrg, please read its section in the [org-mode documentation](
 
 Then visit our Documentation and FAQ:
 
-**[MobileOrg 0.8.X Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
+**[MobileOrg 0.9.X Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
 
 **MobileOrg [[FAQ]]**
 
@@ -21,7 +21,7 @@ If the market link isn't available to you, you may also download the APK directl
 
 [MobileOrg Direct Download](http://matburt.net/files/MobileOrg-release.apk)
 
-### 0.8.0 Release Notes ###
+### 0.9.0 Release Notes ###
 
 MobileOrg has gone through a lot of changes recently. Because of this you will need to re-synchronize all of your org files.
 
@@ -31,6 +31,7 @@ Some of the new features:
 - Search Support
 - Encryption Support
 - Synchronize over SSH/SCP
+- Synchronize over UbuntuOne
 - Calendar Integration (with reminders)
 - Locale/Tasker Plugin
 - Self-signed ssl webdav certificates
@@ -91,7 +92,6 @@ Before getting started you should check out the HACKING file in our main repo:
 #### Future ideas (Want to contribute?  Pick one of these) ####
 * Extending org-mobile with new features
 * Git synchronizer
-* UbuntuOne synchronizer
 * Integrate with [ASE](http://code.google.com/p/android-scripting/) for possible Org Babel Support
 * Location awareness possibly with the new [google-maps package for Emacs](http://julien.danjou.info/software/google-maps.el)
 * Implement new widget that supports capturing notes and triggering synchronization
