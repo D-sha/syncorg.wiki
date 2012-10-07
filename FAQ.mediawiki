@@ -24,7 +24,7 @@ MobileOrg stores the information contained in org files into a database. To view
 
 === Synchronization only updates the agendas.org file even though other files are added to index file ===
 
-Take a look in your ''checksums.dat'' file in your ''org-mobile-directory'' -- it is probably incomplete. If you are running Windows, download [ftp://ftp.gnupg.org/gcrypt/binary/sha1sum.exe sha1sum] and set the variable ''org-mobile-checksum-binary'' in Emacs to point to it. Finally delete your old ''checksums.dat'', do a ''org-mobile-push'' and verify that all files are added to it properly.
+Take a look in your ''checksums.dat'' file in your ''org-mobile-directory'' -- it is probably incomplete. If you are running Windows, download [ftp://ftp.gnupg.org/gcrypt/binary/sha1sum.exe sha1sum] and set the variable ''org-mobile-checksum-binary'' in Emacs to point to it. Also delete the file that the Emacs variable ''org-id-locations'' points to. Finally delete your old ''checksums.dat'', do a ''org-mobile-push'' and verify that all files are added to it properly.
 
 === Running ''org-mobile-push'' aborts with an error related to ''org-id-locations'' ===
 
