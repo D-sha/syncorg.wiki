@@ -22,6 +22,14 @@ More details on how to set up ''org-mobile-push'' can be found [http://orgmode.o
 
 MobileOrg stores the information contained in org files into a database. To view files, they first need to be transfered into that database. This is what the synchronizers do. It is currently not possible to edit files directly and will most likely not be in the near future.
 
+=== Synchronization only updates the agendas.org file even though other files are added to index file ===
+
+Take a look in your ''checksums.dat'' file in your ''org-mobile-directory'' -- it is probably incomplete. If you are running Windows, download [ftp://ftp.gnupg.org/gcrypt/binary/sha1sum.exe sha1sum] and set the variable ''org-mobile-checksum-binary'' in Emacs to point to it. Finally delete your old ''checksums.dat'', do a ''org-mobile-push'' and verify that all files are added to it properly.
+
+=== Running ''org-mobile-push'' aborts with an error related to ''org-id-locations'' ===
+
+Orgmode will cache your :ID: locations into a file. The Emacs variable ''org-id-locations'' specifies where this file is saved. Deleting it is usually enough to fix that problem.
+
 === The synchronization with the calendar doesn't work! ===
 
 The calendar synchronizer will currently only update the calendar when files are changed through synchronization or if they are removed. The changes won't show up immediately when changing calendar options in the settings menu. When changing any of the options, such as enabling the calendar, press "Clear Database" in the settings menu and synchronize again.
