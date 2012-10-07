@@ -75,9 +75,6 @@ To get org-mode to pull at startup and monitor the file MobileOrg writes to, add
 (run-with-timer 0 (* 5 60) 'org-mobile-pull)
 </pre>
 
-=== Why is the formatting of the code above wrong? ===
-See [https://github.com/github/markup/issues/78 issue 78]
-
 === Org-mode doesn't recognize edit:newheading nodes ===
 See issue [https://github.com/matburt/mobileorg-android/issues/172 issue 172] for a patch to add this functionality. Hopefully this will get merged upstream some day.
 
