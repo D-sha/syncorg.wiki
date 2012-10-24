@@ -78,7 +78,7 @@ Check out the "Settings" menu for new options.
 
 ### Known Issues ###
 
-For a list of known issues, please see the [issue tracker](https://github.com/matburt/mobileorg-android/issues). Before posting any new issues, please check the [[FAQ]].
+For a list of known issues, please see the [issue tracker](https://github.com/matburt/mobileorg-android/issues). Before posting any new issues, please check the [[FAQ]] and search the issue tracker. Someone might have already reported a similar problem.
 
 ### Contributing ###
 
