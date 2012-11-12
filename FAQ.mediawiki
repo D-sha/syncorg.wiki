@@ -41,7 +41,7 @@ The code below will check if an org file that was saved is in the mobile agenda 
 <pre>(defvar org-mobile-push-timer nil
   "Timer that `org-mobile-push-timer' used to reschedule itself, or nil.")
 
-(defun org-mobile-push-with-delay (secs) \n
+(defun org-mobile-push-with-delay (secs)
   (when org-mobile-push-timer
     (cancel-timer org-mobile-push-timer))
   (setq org-mobile-push-timer
