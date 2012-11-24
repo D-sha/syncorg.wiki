@@ -28,7 +28,7 @@ Take a look in your ''checksums.dat'' file in your ''org-mobile-directory'' -- i
 
 === Running ''org-mobile-push'' aborts with an error related to ''org-id-locations'' ===
 
-Orgmode will cache your :ID: locations into a file. The Emacs variable ''org-id-locations'' specifies where this file is saved. Deleting it is usually enough to fix that problem.
+Orgmode will cache your :ID: locations into a file. The Emacs variable ''org-id-locations-file'' specifies where this file is saved. Deleting it is usually enough to fix that problem.
 
 === The synchronization with the calendar doesn't work! ===
 
