@@ -21,6 +21,40 @@ If the market link isn't available to you, you may also download the APK directl
 
 [MobileOrg Direct Download](http://matburt.net/files/MobileOrg-release.apk)
 
+Starting with MobileOrg 0.9.5, all releases are available at 
+
+[MobileOrg Release Archive](http://matburt.net/files/MobileOrg/)
+
+
+### 0.9.7 Release Notes ###
+
+- Many bug fixes
+- Calendar improvements
+- Pull data from Calendar
+- SSH Key based auth
+- Dynamic Agenda
+- All new capture widget
+- Support inherited tags
+- Font size preferencees
+
+### 0.9.6 Release Notes ###
+
+A bugfix release for 0.9.5
+
+Changes for 0.9.6:
+
+- Fix error reporting in Dropbox Synchronizer
+- Fix UI inconsistency on capture screen
+- Fix a bug that would lose the payload when
+  changing screen orientation in capture
+- Fix an issue with Calendar synchronization
+  regarding including entries that don't have
+  a TODO keyword
+- Fix a bug where the sdcard synchronizer would
+  use the parent folder of the folder actually
+  selected
+
+
 ### 0.9.0 Release Notes ###
 
 MobileOrg has gone through a lot of changes recently. Because of this you will need to re-synchronize all of your org files.
