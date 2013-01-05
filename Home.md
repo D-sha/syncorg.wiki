@@ -3,9 +3,13 @@ Before using MobileOrg, please read its section in the [org-mode documentation](
 
 Then visit our Documentation and FAQ:
 
-**[MobileOrg 0.9.X Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
+**[Documentation](https://github.com/matburt/mobileorg-android/wiki/Documentation)**
 
-**MobileOrg [[FAQ]]**
+**[[FAQ]]**
+
+If you still have problems, feel free to post on the mailing list:
+
+**[Mailing list](https://groups.google.com/forum/?fromgroups#!forum/mobileorg-android)**
 
 ### How to get it ###
 
