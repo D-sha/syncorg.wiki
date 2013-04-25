@@ -52,7 +52,8 @@ The code below will check if an org file that was saved is in the mobile agenda 
  (lambda () 
    (when (eq major-mode 'org-mode)
      (dolist (file (org-mobile-files-alist))
-       (if (string= (expand-file-name (car file)) (buffer-file-name))
+      (if (string= (file-truename (expand-file-name (car file)))
+		   (file-truename (buffer-file-name)))
            (org-mobile-push-with-delay 30)))
    )))
 
