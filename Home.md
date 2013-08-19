@@ -19,6 +19,8 @@ MobileOrg for Android is now available from the Android market, browse to the fo
 
 [MobileOrg in the Android Market on the web](https://market.android.com/details?id=com.matburt.mobileorg)
 
+[MobileOrg on F-Droid](https://f-droid.org/repository/browse/?fdfilter=mobileorg&fdid=com.matburt.mobileorg)
+
 There's also a donate version!
 
 If the market link isn't available to you, you may also download the APK directly by clicking the following link
