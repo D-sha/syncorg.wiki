@@ -72,8 +72,7 @@ To get org-mode to pull at startup and monitor the file MobileOrg writes to, add
    0 secs
    (lambda (f p)
      (unless (< p (second (time-since (elt (file-attributes f) 5))))
-       (org-mobile-pull)))
-   file secs))
+       (org-mobile-pull)))))
 
 (install-monitor (file-truename
                   (concat
