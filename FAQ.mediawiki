@@ -87,3 +87,9 @@ To get org-mode to pull at startup and monitor the file MobileOrg writes to, add
 
 === The Dropbox synchronizer doesn't work when I compile MobileOrg from the source code! ===
 The file in ''res/values/dropbox.xml'' should contain a valid key for the Dropbox API. It is against the terms Dropbox provides to distribute the key that is integrated in the release version on Market. You can however create your own personal developer keys by going to [https://www.dropbox.com/developers/apps]. Because mobileorg-android still uses the deprecated v0 of the Dropbox API, you will need to file a Dropbox API support request from the [https://www.dropbox.com/developers developer site] and ask them to specifically enable your app keys to work with API v0.
+
+NOTE: I received this from Dropbox 3/27/14 in response to a request to enable my keys for API v0:
+
+Thanks for writing in. The old v0 version of the API is no longer available, so unfortunately I can't make it available for your app. There's a migration guide here though:
+
+https://www.dropbox.com/developers/reference/migration 
