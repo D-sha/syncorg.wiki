@@ -72,7 +72,7 @@ Before getting started you should check out the HACKING file in our main repo:
 #### Future ideas (Want to contribute?  Pick one of these) ####
 * Extending org-mobile with new features
 * Git synchronizer
-* Integrate with [ASE](http://code.google.com/p/android-scripting/) for possible Org Babel Support
+* Integrate with [SL4A](https://github.com/damonkohler/sl4a#readme) for possible Org Babel Support
 * Location awareness possibly with the new [google-maps package for Emacs](http://julien.danjou.info/software/google-maps.el)
 * Implement new widget that supports capturing notes and triggering synchronization
 * Translate strings to a new language or update incomplete translations
