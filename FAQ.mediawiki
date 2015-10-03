@@ -65,13 +65,15 @@ The code below will check if an org file that was saved is in the mobile agenda 
 
 To get org-mode to pull at startup and monitor the file MobileOrg writes to, add the following to your Emacs configuration:
 <pre>
+(require 'org-mobile)
+
 (org-mobile-pull) ;; run org-mobile-pull at startup
 
 (defun install-monitor (file secs)
   (run-with-timer
    0 secs
    (lambda (f p)
-     (unless (< p (second (time-since (elt (file-attributes f) 5))))
+     (unless (< p (float-time (time-since (elt (file-attributes f) 5))))
        (org-mobile-pull)))
    file secs))
 
