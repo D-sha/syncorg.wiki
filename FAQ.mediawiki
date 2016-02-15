@@ -63,6 +63,8 @@ The code below will check if an org file that was saved is in the mobile agenda 
 
 === How do I get org-mode to execute ''org-mobile-pull'' automatically? ===
 
+'''Warning!''' <code>org-mobile-pull</code> removes incoming changes immediately from the <code>mobileorg.org</code> file but leaves them unsaved in the buffers for your org files.  So under this configuration, if you open Emacs to do something unrelated to your org files and do not pay attention to the prompt about saving the org buffers when you quit, it is very easy to accidentally lose your changes.  If this happens, you may be able to recover your data from the <code>mobileorg.org~</code> backup file.
+
 To get org-mode to pull at startup and monitor the file MobileOrg writes to, add the following to your Emacs configuration:
 <pre>
 (require 'org-mobile)
