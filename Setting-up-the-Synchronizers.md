@@ -1,8 +1,8 @@
 # Setting up the Synchronizers
 
-# MobileOrg Setup
+# SyncOrg Setup
 
-When you start MobileOrg for the first time you will be presented with the new setup wizard
+When you start SyncOrg for the first time you will be presented with the new setup wizard
 
 ![First run wizard](http://matburt.net/org-screen-captures/wizard-start.png)
 
@@ -12,9 +12,9 @@ From here you can select where you would like to synchronize your org files from
 
 Assuming you use a mode other than **Capture Only** you will need to configure org-mode to push your files to the location that they will be synchronized from.  Read the following section in the org-mode manual for details:
 
-http://orgmode.org/manual/MobileOrg.html#MobileOrg
+http://orgmode.org/manual/SyncOrg.html#SyncOrg
 
-When notes are captured in MobileOrg, or when edits are made they will be stored in a file called **mobileorg.org** which org-mode knows how to parse.
+When notes are captured in SyncOrg, or when edits are made they will be stored in a file called **mobileorg.org** which org-mode knows how to parse.
 
 # Synchronizing From WebDAV
 

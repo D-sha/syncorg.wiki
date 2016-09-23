@@ -8,7 +8,7 @@ You can also set up *Background Sync* and configure the *Backup Sync Interval* t
 [[http://matburt.net/org-screen-captures/mobileorg-synchronization-settings.png]]
 
 ** View Settings
-The view settings allow you to change MobileOrg's behavior when you are viewing certain elements.  *Use Agenda Titles* enables the use of custom agenda titles, this and *Combine Block Agendas* both require a full resync of any Agenda files (see *Clear Database*)
+The view settings allow you to change SyncOrg's behavior when you are viewing certain elements.  *Use Agenda Titles* enables the use of custom agenda titles, this and *Combine Block Agendas* both require a full resync of any Agenda files (see *Clear Database*)
 
 [[http://matburt.net/org-screen-captures/mobileorg-viewing-settings.png]]
 
@@ -26,6 +26,6 @@ The storage settings allows you to change the storage behavior of mobileorg cont
 
 ** Calendar Settings
 
-See the following page on setting up MobileOrg to integrate with Android's calendar interface:
+See the following page on setting up SyncOrg to integrate with Android's calendar interface:
 
 *[[https://github.com/matburt/mobileorg-android/wiki/Setting-up-Calendar-Support][Setting up Calendar Support]]*
