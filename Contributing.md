@@ -16,3 +16,17 @@ Before getting started you should check out the HACKING file in our main repo:
 
 - Fork this repository and submit a merge request with the completed feature
 - Please use 4 character spaces and no hard tabs
+
+
+#### Android Studio Setup ####
+
+- Install Android 6 API 24 if you haven't already:
+Go to File -> Settings and search for "Android SDK", check "Android6.0 (Marshmallow)" and click apply.
+
+- Import the project from github:
+File -> New -> Project from version control -> Github
+
+- In import project from Gradle, select "Use default gradle wrapper".
+
+- You may have an error at this point: "SDK location not found". No worries, you are missing the specific version of the Build Tools. Leave the import menu and open the project normally (Open an existing Android Studio Project). Android-Studio will report the missing Build Tools and prompt you to download it and sync the project. Do it and you should be all good.
+
