@@ -10,11 +10,11 @@ If you still have problems, feel free to post on the mailing list:
 
 ### How to get it ###
 
-SyncOrg for Android is now available from the Android market: (https://market.android.com/details?id=com.coste.syncorg)
+SyncOrg for Android is now available from the [Google Play Store](https://market.android.com/details?id=com.coste.syncorg).
 
-If the market link isn't available to you, you may also download the APK directly by clicking the following link
+If the market link isn't available to you, you may also download the APK directly on our
 
-[SyncOrg releases page](https://github.com/wizmer/syncorg/releases)
+[releases page](https://github.com/wizmer/syncorg/releases)
 
 ### Known Issues ###
 
