@@ -11,6 +11,7 @@ The list is vaguely ordered by priority
 * Allow user to add new TODO states from SyncOrg
 * Add encryption
 * Translate strings to a new language or update incomplete translations
+* Allow synchronization from multiple sources at the same time
 
 #### Contributing Guidelines ####
 
