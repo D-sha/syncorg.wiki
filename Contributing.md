@@ -9,6 +9,7 @@ Before getting started you should check out the HACKING file in our main repo:
 The list is vaguely ordered by priority
 * Implement Dropbox and Google Drive synchronization
 * Allow user to add new TODO states from SyncOrg
+* Add encryption
 * Translate strings to a new language or update incomplete translations
 
 #### Contributing Guidelines ####
