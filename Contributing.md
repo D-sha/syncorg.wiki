@@ -10,6 +10,9 @@ The list is vaguely ordered by priority
 * Implement Dropbox and Google Drive synchronization
 * Allow user to add new TODO states from SyncOrg
 * Add encryption
+* Improve UI design.
+  For example, many buttons have still the greyish Android default look. 
+  Having nicer buttons and replacing their text (such as insert/delete nodes) by explicit icons would be nice.
 * Translate strings to a new language or update incomplete translations
 * Allow synchronization from multiple sources at the same time
 
