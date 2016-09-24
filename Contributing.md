@@ -8,6 +8,8 @@ Before getting started you should check out the HACKING file in our main repo:
 #### Future ideas (Want to contribute?  Pick one of these) ####
 The list is vaguely ordered by priority
 * Implement Dropbox and Google Drive synchronization
+* Improving the Agenda:
+  Improving the design. Adding functionalities such as synchronization with other calendars or alarm notifications.
 * Allow user to add new TODO states from SyncOrg
 * Add encryption
 * Improve UI design.
