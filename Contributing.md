@@ -3,7 +3,7 @@ We would like your help!
 If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. Feel free to contact [me](https://github.com/wizmer).
 
 Before getting started you should check out the HACKING file in our main repo:
-[HACKING](https://github.com/wizmer/syncorg/wiki/Contributing)
+[HACKING](https://github.com/wizmer/syncorg/blob/master/HACKING.md)
 
 #### Future ideas (Want to contribute?  Pick one of these) ####
 The list is vaguely ordered by priority
