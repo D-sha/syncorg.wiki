@@ -26,8 +26,8 @@ The list is vaguely ordered by priority
 
 #### Android Studio Setup ####
 
-- Install Android 6 API 24 if you haven't already:
-Go to File -> Settings and search for "Android SDK", check "Android6.0 (Marshmallow)" and click apply.
+- Install Android 7 API 24 if you haven't already:
+Go to File -> Settings and search for "Android SDK", check "Android7.0 (Nougat)" and click apply.
 
 - Import the project from github:
 File -> New -> Project from version control -> Github
