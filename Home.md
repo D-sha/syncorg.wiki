@@ -4,7 +4,7 @@
 
 **[[FAQ]]**
 
-SyncOrg can use Git to synchronize your files. If you need help with the setup please check https://github.com/wizmer/syncorg/wiki/Git-newb's-Corner
+[SyncOrg & Git documentation](https://github.com/wizmer/syncorg/wiki/Git-newb's-Corner)
 
 ### How to get it ###
 
