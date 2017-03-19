@@ -1,12 +1,7 @@
 ### Getting Started ###
 
 **[Documentation](https://github.com/wizmer/syncorg/wiki/Documentation)**
-
 **[[FAQ]]**
-
-If you still have problems, feel free to post on the mailing list:
-
-**[Mailing list](https://groups.google.com/forum/?fromgroups#!forum/mobileorg-android)**
 
 ### How to get it ###
 
