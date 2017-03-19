@@ -4,7 +4,7 @@
 
 **[[FAQ]]**
 
-[SyncOrg & Git documentation](https://github.com/wizmer/syncorg/wiki/Git-newb's-Corner)
+**[SyncOrg & Git](https://github.com/wizmer/syncorg/wiki/Git-newb's-Corner)**
 
 ### How to get it ###
 
