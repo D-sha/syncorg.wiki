@@ -1,7 +1,10 @@
 ### Getting Started ###
 
 **[Documentation](https://github.com/wizmer/syncorg/wiki/Documentation)**
+
 **[[FAQ]]**
+
+SyncOrg can you Git to synchronize your files, if you need help with the setup please check https://github.com/wizmer/syncorg/wiki/Git-newb's-Corner
 
 ### How to get it ###
 
