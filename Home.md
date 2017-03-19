@@ -10,10 +10,10 @@ If you still have problems, feel free to post on the mailing list:
 
 ### How to get it ###
 
-You can get SyncOrg from:
-1. the [Google Play Store](https://market.android.com/details?id=com.coste.syncorg).
-2. the open-source package manager: https://fossdroid.com/
-3. Alternatively, you can also download the APK directly on the
+You can get SyncOrg:
+1. From the [Google Play Store](https://market.android.com/details?id=com.coste.syncorg).
+2. From he open-source package manager: https://fossdroid.com/
+3. Alternatively, you can also download the APK directly from the
 [releases page](https://github.com/wizmer/syncorg/releases)
 
 ### Known Issues ###
