@@ -1,1 +1,26 @@
-Welcome to the syncorg wiki!
+* Getting Started
+
+** [[https://github.com/wizmer/syncorg/wiki/Documentation][Documentation]]
+
+** [[FAQ]]
+
+** [[https://github.com/D-sha/syncorg/wiki/Git-newb's-Corner][SyncOrg & Git]]
+
+* How to get it
+
+You can get SyncOrg:
+
+You can also download the APK directly from the
+[[https://github.com/wizmer/syncorg/releases][releases page]]
+Coming soon to the Play store and possibly fdroid
+
+* Known Issues
+
+For a list of known issues, please see the [[https://github.com/D-sha/syncorg/issues][issue tracker]]. Before posting any new issues, please check the [[FAQ]] and search the issue tracker.
+Someone might have already reported a similar problem.
+
+* Contributing ###
+
+Check the [[https://github.com/wizmer/syncorg/wiki/Contributing][Contributing page]]
+
+

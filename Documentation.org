@@ -1,5 +1,5 @@
 * Documentation
-If you find you are having trouble setting up SyncOrg please [[https://github.com/matburt/mobileorg-android/wiki/FAQ][visit our faq]]
+If you find you are having trouble setting up SyncOrg please [[FAQ][visit our FAQ]]
 
 * Initial Setup
 
