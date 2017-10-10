@@ -1,7 +1,7 @@
 * We would like your help!
 
 If you want to contribute, have a look at the issue tracker to get a general feel for the status of the project. Below is a list of features we would like to see contributions for. 
-Feel free to contact [[https://github.com/D-sha][me]].
+Feel free to contact [[https://github.com/wizmer][wizmer]].
 
 * Future ideas 
 (Want to contribute?  Pick one of these)
@@ -12,7 +12,7 @@ The list is vaguely ordered by priority
 ** Allow user to add new TODO states from SyncOrg
 ** Add encryption
 ** Improve UI design.
-  For example, many buttons have still the greyish Android default look. 
+For example, many buttons have still the greyish Android default look. 
   Having nicer buttons and replacing their text (such as insert/delete nodes) by explicit icons would be nice.
 ** Translate strings to a new language or update incomplete translations
 ** Allow synchronization from multiple sources at the same time

@@ -9,14 +9,15 @@
 * How to get it
 
 You can get SyncOrg:
-
-You can also download the APK directly from the
-[[https://github.com/D-sha/syncorg/releases][releases page]]
-Coming soon to the Play store and possibly fdroid
+1. From the [[https://market.android.com/details?id=com.coste.syncorg][Google Play Store]].
+2. From he open-source package manager: [[https://fossdroid.com/][fossdroid]]
+3. Alternatively, you can also download the APK directly from the
+[[https://github.com/wizmer/syncorg/releases][releases page]]
 
 * Known Issues
 
-For a list of known issues, please see the [[https://github.com/D-sha/syncorg/issues][issue tracker]]. Before posting any new issues, please check the [[FAQ]] and search the issue tracker.
+For a list of known issues, please see the [[https://github.com/wizmer/syncorg/issues][issue tracker]].
+Before posting any new issues, please check the [[FAQ]] and search the issue tracker.
 Someone might have already reported a similar problem.
 
 * Contributing
